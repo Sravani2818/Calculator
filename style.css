@@ -18,18 +18,24 @@ place-items: center; */
 }
 
 .calculator{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
 padding: 15px;
 box-shadow: 0 0 15px whitesmoke;
 border: 2px solid greenyellow;
 background:deepskyblue;
 border-radius: 15px;
+width: 360px;
+max-width: 90vw;
 }
 
 .display input{
-width: 360px;
+width: 100%;
 border: none;
 outline: none;
-padding: 20px;
+padding: 15px;
 margin: 10px;
 background: transparent;
 color: #fff;
@@ -45,21 +51,22 @@ color: #fff;
 button{
 width: 70px;
 height: 70px;
-margin: 10px;
+margin: 8px;
 background: transparent;
 font-size: 25px;
 font-weight: 600;
 border: 0;
-border-radius: 17%;
+border-radius: 15%;
 box-shadow: 10px 10px 15px black;
 outline: 1px solid grey;
-outline-offset: 3px;
+outline-offset: 2px;
 cursor: pointer;
+transition: 0.2s;
 }
 
 button:active{
 background:chartreuse;
-transform: translate (2px, 2px);
+transform: scale(0.95);
 }
 
 .opr{
@@ -71,4 +78,23 @@ font-size: 700;
 #eqBtn{
 background: orangered;
 font-weight: 900;
+color: #fff;
+}
+
+/* Responsive for Mobile */
+@media screen and (max-width: 600px){
+  .calculator{
+    width: 95%;
+    padding: 10px;
+  }  
+}
+.display input{
+    font-size: 28px;
+    padding: 12px;
+}
+button{
+    width: 55px;
+    height: 55px;
+    margin: 6px;
+    font-size: 18px;
 }
